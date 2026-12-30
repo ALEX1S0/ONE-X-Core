@@ -20,7 +20,7 @@ Official distribution & issue tracker repository for **ONE X Core** — a native
 ## Security & Verification
 Every installer ships with a matching `.sha256.txt` checksum on the Releases page:
 ```powershell
-Get-FileHash .\ONE-X-Core-Setup-v1.0.1.exe -Algorithm SHA256
+Get-FileHash .\ONE-X-Core-Setup-v1.0.2.exe -Algorithm SHA256
 ```
 
 > **Beta & SmartScreen Note:** ONE X Core is currently in **Beta** and is an independent free release without a paid code-signing certificate yet. If Windows SmartScreen displays a prompt, verify the SHA-256 hash matches the release page, then click **More info → Run anyway**.
